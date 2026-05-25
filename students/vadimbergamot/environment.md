@@ -53,8 +53,8 @@
      Static hostname: kuber-cp-1
        Icon name: computer-vm
          Chassis: vm 🖴
-      Machine ID: 7e89fcb7459a47cc851de51faaecf80d
-         Boot ID: d59cc0a072cc4e89a7e265f3550e2977
+      Machine ID: b0d332cfe1024c839008121533fc142a
+         Boot ID: 5df1410659da407d9bb2dcb93691091c
   Virtualization: microsoft
 Operating System: Ubuntu 24.04.4 LTS
           Kernel: Linux 6.8.0-117-generic
@@ -63,13 +63,14 @@ Operating System: Ubuntu 24.04.4 LTS
   Hardware Model: Virtual Machine
 Firmware Version: 090008
    Firmware Date: Fri 2018-12-07
-    Firmware Age: 7y 5month 2w 2d
+    Firmware Age: 7y 5month 2w 3d
 
-Static hostname: kuber-worker-1
+
+  Static hostname: kuber-worker-1
        Icon name: computer-vm
          Chassis: vm 🖴
       Machine ID: 8c73bbd1050c475c882477cf0a5b63a5
-         Boot ID: c0df82ac6fac469cbf485a7545cbf694
+         Boot ID: 209e9d458256434d8f74d9fb31dc6618
   Virtualization: microsoft
 Operating System: Ubuntu 24.04.4 LTS
           Kernel: Linux 6.8.0-117-generic
@@ -78,14 +79,14 @@ Operating System: Ubuntu 24.04.4 LTS
   Hardware Model: Virtual Machine
 Firmware Version: 090008
    Firmware Date: Fri 2018-12-07
-    Firmware Age: 7y 5month 2w 2d
+    Firmware Age: 7y 5month 2w 3d
 
- root@kuber-worker-2:/home/bergamot# hostnamectl
- Static hostname: kuber-worker-2
+
+Static hostname: kuber-worker-2
        Icon name: computer-vm
          Chassis: vm 🖴
       Machine ID: 77c9fb0b76b74bc29a1d6f40d8b12fd8
-         Boot ID: 66712931e2a446ecad4acf15ca0cc75f
+         Boot ID: 032868f7312f405aa4d5950bcee4f951
   Virtualization: microsoft
 Operating System: Ubuntu 24.04.4 LTS
           Kernel: Linux 6.8.0-117-generic
@@ -94,7 +95,8 @@ Operating System: Ubuntu 24.04.4 LTS
   Hardware Model: Virtual Machine
 Firmware Version: 090008
    Firmware Date: Fri 2018-12-07
-    Firmware Age: 7y 5month 2w 2d
+    Firmware Age: 7y 5month 2w 3d
+
    
 
 
@@ -142,21 +144,25 @@ tmpfs                              5.0M     0  5.0M   0% /run/lock
 /dev/sda2                          2.0G  103M  1.7G   6% /boot
 tmpfs                              596M   12K  596M   1% /run/user/1000
 
+df -h
 Filesystem                         Size  Used Avail Use% Mounted on
-tmpfs                              392M  784K  391M   1% /run
-/dev/mapper/ubuntu--vg-ubuntu--lv  9.8G  4.2G  5.1G  46% /
+tmpfs                              392M  736K  391M   1% /run
+/dev/mapper/ubuntu--vg-ubuntu--lv   13G  2.3G   10G  19% /
 tmpfs                              2.0G     0  2.0G   0% /dev/shm
 tmpfs                              5.0M     0  5.0M   0% /run/lock
 /dev/sda2                          1.7G  103M  1.5G   7% /boot
 tmpfs                              392M   12K  392M   1% /run/user/1000
 
+ df -h
 Filesystem                         Size  Used Avail Use% Mounted on
-tmpfs                              392M  784K  391M   1% /run
-/dev/mapper/ubuntu--vg-ubuntu--lv  9.8G  4.2G  5.1G  46% /
+tmpfs                              392M  736K  391M   1% /run
+/dev/mapper/ubuntu--vg-ubuntu--lv   13G  4.3G  8.1G  35% /
 tmpfs                              2.0G     0  2.0G   0% /dev/shm
 tmpfs                              5.0M     0  5.0M   0% /run/lock
 /dev/sda2                          1.7G  103M  1.5G   7% /boot
 tmpfs                              392M   12K  392M   1% /run/user/1000
+root@kuber-worker-2:/# df -h /
+
 ### nproc
 
      nproc
